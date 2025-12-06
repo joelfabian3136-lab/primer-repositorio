@@ -1,5 +1,0 @@
-print("Hisssssss...")
-print("Hisssssss...")
-print("Hisssssss...")
-print("Hisssssss...")
-print("Hisssssss...")
